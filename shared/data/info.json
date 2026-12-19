@@ -1,0 +1,73 @@
+{
+  "longitude": -119.77477309999999,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Lee+Parkers+Construction/data=!4m7!3m6!1s0x80945fc5965e57b7:0xfc9c2d3c05115175!8m2!3d36.7096541!4d-119.7747731!16s%2Fg%2F11d_8t4sqp!19sChIJt1delsVflIARdVERBTwtnPw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "18202473529731010933",
+  "title": "Lee Parkers Construction",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "2550 S East Ave, Fresno, CA 93706",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 246-0512",
+  "plus_code": "P65G+V3 Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.7096541,
+  "longtitude": -119.77477309999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945fc5965e57b7:0xfc9c2d3c05115175",
+  "street_view_url": "",
+  "place_id": "ChIJt1delsVflIARdVERBTwtnPw",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "115346153487319614271",
+    "name": "Lee Parkers Construction (Owner)",
+    "link": "https://www.google.com/maps/contrib/115346153487319614271"
+  },
+  "complete_address": {
+    "borough": "Edison",
+    "street": "2550 S East Ave",
+    "city": "Fresno",
+    "postal_code": "93706",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
